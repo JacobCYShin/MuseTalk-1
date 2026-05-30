@@ -501,9 +501,9 @@ class FaceDataset(Dataset):
 class HDTFDataset(FaceDataset):
     """HDTF dataset class"""
     def __init__(self, cfg):
-        root_path = './dataset/HDTF/meta'
+        root_path = './dataset/LDS/meta'
         list_paths = [
-            './dataset/HDTF/train.txt',
+            './dataset/LDS/train.txt',
         ]
         
 

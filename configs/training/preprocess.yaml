@@ -1,5 +1,5 @@
 clip_len_second: 30 # the length of the video clip
-video_root_raw: "./dataset/HDTF/source/" # the path of the original video
+video_root_raw: "./dataset/LDS/source/" # the path of the original video
 val_list_hdtf:
   - RD_Radio7_000
   - RD_Radio8_000
@@ -23,9 +23,9 @@ val_list_hdtf:
   - WRA_VickyHartzler_000
 
 # following dir will be automatically generated
-video_root_25fps: "./dataset/HDTF/video_root_25fps/"
-video_file_list: "./dataset/HDTF/video_file_list.txt"
-video_audio_clip_root:  "./dataset/HDTF/video_audio_clip_root/"
-meta_root: "./dataset/HDTF/meta/"
-video_clip_file_list_train: "./dataset/HDTF/train.txt"
-video_clip_file_list_val: "./dataset/HDTF/val.txt"
+video_root_25fps: "./dataset/LDS/video_root_25fps/"
+video_file_list: "./dataset/LDS/video_file_list.txt"
+video_audio_clip_root:  "./dataset/LDS/video_audio_clip_root/"
+meta_root: "./dataset/LDS/meta/"
+video_clip_file_list_train: "./dataset/LDS/train.txt"
+video_clip_file_list_val: "./dataset/LDS/val.txt"

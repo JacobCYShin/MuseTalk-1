@@ -349,7 +349,7 @@ To train MuseTalk, you need to prepare your dataset following these steps:
 
 1. **Place your source videos** 
 
-   For example, if you're using the HDTF dataset, place all your video files in `./dataset/HDTF/source`.
+   For example, if you're using the LDS dataset, place all your video files in `./dataset/LDS/source`.
 
 2. **Run the preprocessing script**
    ```bash

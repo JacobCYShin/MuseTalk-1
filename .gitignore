@@ -10,6 +10,7 @@ models/
 *.py[cod]
 *$py.class
 dataset/
+reports/
 ffmpeg*
 ffmprobe*
 ffplay*

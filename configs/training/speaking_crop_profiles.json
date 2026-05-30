@@ -1,0 +1,102 @@
+{
+  "CAM-1": {
+    "crop_size": 1280,
+    "crop_center_x": 0.5391203703703704,
+    "crop_center_y": 0.2503125,
+    "target_face_anchor_x": 0.5,
+    "target_face_anchor_y": 0.4,
+    "samples": 3,
+    "detections": 3,
+    "sample_videos": [
+      "CAM-1/S-AC-1.mp4"
+    ],
+    "face_center_x_median": 0.5391203703703704,
+    "face_center_y_median": 0.2786458333333333,
+    "face_width_ratio_median": 0.25046296296296294,
+    "face_height_ratio_median": 0.16197916666666667,
+    "frame_width_median": 2160,
+    "frame_height_median": 3840,
+    "face_detect_max_dim": 960,
+    "face_detector": "mediapipe.face_landmarker",
+    "face_landmarker_model": "/Users/rond_scy/Desktop/Dev/MuseTalk/models/mediapipe/face_landmarker.task",
+    "face_mesh": "",
+    "face_cascade": "",
+    "key_points_inside_ratio_median": 1.0,
+    "landmarks_inside_ratio_median": 1.0
+  },
+  "CAM-2": {
+    "crop_size": 1280,
+    "crop_center_x": 0.525,
+    "crop_center_y": 0.24875,
+    "target_face_anchor_x": 0.5,
+    "target_face_anchor_y": 0.4,
+    "samples": 3,
+    "detections": 3,
+    "sample_videos": [
+      "CAM-2/S-BC-1.mp4"
+    ],
+    "face_center_x_median": 0.525,
+    "face_center_y_median": 0.27708333333333335,
+    "face_width_ratio_median": 0.24259259259259258,
+    "face_height_ratio_median": 0.15729166666666666,
+    "frame_width_median": 2160,
+    "frame_height_median": 3840,
+    "face_detect_max_dim": 960,
+    "face_detector": "mediapipe.face_landmarker",
+    "face_landmarker_model": "/Users/rond_scy/Desktop/Dev/MuseTalk/models/mediapipe/face_landmarker.task",
+    "face_mesh": "",
+    "face_cascade": "",
+    "key_points_inside_ratio_median": 1.0,
+    "landmarks_inside_ratio_median": 1.0
+  },
+  "CAM-3": {
+    "crop_size": 1536,
+    "crop_center_x": 0.5326388888888889,
+    "crop_center_y": 0.305,
+    "target_face_anchor_x": 0.5,
+    "target_face_anchor_y": 0.4,
+    "samples": 3,
+    "detections": 3,
+    "sample_videos": [
+      "CAM-3/S-CC-1.mp4"
+    ],
+    "face_center_x_median": 0.5326388888888889,
+    "face_center_y_median": 0.358203125,
+    "face_width_ratio_median": 0.3699074074074074,
+    "face_height_ratio_median": 0.23619791666666667,
+    "frame_width_median": 2160,
+    "frame_height_median": 3840,
+    "face_detect_max_dim": 960,
+    "face_detector": "mediapipe.face_landmarker",
+    "face_landmarker_model": "/Users/rond_scy/Desktop/Dev/MuseTalk/models/mediapipe/face_landmarker.task",
+    "face_mesh": "",
+    "face_cascade": "",
+    "key_points_inside_ratio_median": 1.0,
+    "landmarks_inside_ratio_median": 1.0
+  },
+  "CAM-4": {
+    "crop_size": 1280,
+    "crop_center_x": 0.46875,
+    "crop_center_y": 0.24432291666666666,
+    "target_face_anchor_x": 0.5,
+    "target_face_anchor_y": 0.4,
+    "samples": 3,
+    "detections": 3,
+    "sample_videos": [
+      "CAM-4/S-DC-1.mp4"
+    ],
+    "face_center_x_median": 0.46875,
+    "face_center_y_median": 0.27265625,
+    "face_width_ratio_median": 0.2611111111111111,
+    "face_height_ratio_median": 0.17135416666666667,
+    "frame_width_median": 2160,
+    "frame_height_median": 3840,
+    "face_detect_max_dim": 960,
+    "face_detector": "mediapipe.face_landmarker",
+    "face_landmarker_model": "/Users/rond_scy/Desktop/Dev/MuseTalk/models/mediapipe/face_landmarker.task",
+    "face_mesh": "",
+    "face_cascade": "",
+    "key_points_inside_ratio_median": 1.0,
+    "landmarks_inside_ratio_median": 1.0
+  }
+}
